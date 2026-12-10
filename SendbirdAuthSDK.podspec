@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name         = 'SendbirdAuthSDK'
-  s.version      = "1.2.3"
+  s.version      = "1.2.4"
   s.summary      = 'Sendbird Auth iOS Framework'
   s.description  = 'Authentication module for Sendbird iOS SDK'
   s.homepage     = 'https://sendbird.com'
@@ -15,7 +15,7 @@ Pod::Spec.new do |s|
     'Young Hwang' => 'young.hwang@sendbird.com',
     'Kai Lee' => 'kai.lee@sendbird.com'
   }
-  s.source       = { :http => "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.3/SendbirdAuthSDK.zip", :sha1 => "302ab66a7887600f8ee27282cd6acc350969b1e0" }
+  s.source       = { :http => "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.4/SendbirdAuthSDK.zip", :sha1 => "94fc34beb5d0234c3d2260c527cd35b3e06f453c" }
   s.requires_arc = true
   s.platform = :ios, '13.0'
   s.documentation_url = 'https://sendbird.com/docs/chat'

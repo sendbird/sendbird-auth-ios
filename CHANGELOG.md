@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.4](https://github.com/sendbird/sendbird-auth-ios/releases/tag/1.2.4) (Dec 10, 2026)
+### Changes
+- Fixed rare crashes when copying or decoding malformed data, when a dictionary that cannot be written as JSON was decoded, and when the session key was cleared during a failed connect. (#228)
+- Capped stores that could grow without limit, deleted temporary upload files, and checked limits received from the server. (#227)
+
 ## [1.2.3](https://github.com/sendbird/sendbird-auth-ios/releases/tag/1.2.3) (Nov 19, 2026)
 ### Changes
 - Fixed an issue where a `connect()` call still waiting to start was not answered, or opened a connection, after the user logged out. It now fails once with `connectionCanceled`. (#223)

@@ -21,13 +21,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SendbirdAuthSDK",
-            url: "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.3/SendbirdAuthSDK.xcframework.zip",
-            checksum: "6340927153041a64b3cdebfff4fb8aa434baac929081015e4bd06970cec3c035"
+            url: "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.4/SendbirdAuthSDK.xcframework.zip",
+            checksum: "f63c98e8aa2c7af699589b71dfb327f356416e50900dda3ec0725b94a8fe595d"
         ),
         .binaryTarget(
             name: "SendbirdAuthSDKStatic",
-            url: "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.3/SendbirdAuthSDKStatic.xcframework.zip",
-            checksum: "24f5ef85fb5eceb45904e1f3d14ffffb4c420fcd6046cb210a3ef1865b262306"
+            url: "https://github.com/sendbird/sendbird-auth-ios/releases/download/1.2.4/SendbirdAuthSDKStatic.xcframework.zip",
+            checksum: "1fe786f9c1dce77ea7bfd070b843780c80b93ed926b8e0e735192b0e2da67a5b"
         ),
     ]
 )
